@@ -1,1 +1,0 @@
-"""Reusable Qt widgets for the Pulse interface."""

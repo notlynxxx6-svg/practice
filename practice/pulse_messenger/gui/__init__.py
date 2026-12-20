@@ -1,1 +1,0 @@
-"""qt user-interface package for Pulse."""
